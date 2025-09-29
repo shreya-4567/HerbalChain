@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "herb-1",
+      "description": "A close-up of fresh green herb leaves.",
+      "imageUrl": "https://images.unsplash.com/photo-1595971348132-009effb2a9b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlbiUyMGxlYXZlc3xlbnwwfHx8fDE3NTkxMzI0ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green leaves"
+    },
+    {
+      "id": "herb-2",
+      "description": "A medicinal plant with small flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1636406519300-e37e44598da8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZWRpY2luYWwlMjBwbGFudHxlbnwwfHx8fDE3NTkxODMzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medicinal plant"
+    },
+    {
+      "id": "qr-code",
+      "description": "A placeholder QR code.",
+      "imageUrl": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxciUyMGNvZGV8ZW58MHx8fHwxNzU5MTA0MzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "qr code"
+    },
+    {
+      "id": "map",
+      "description": "A placeholder map showing a location.",
+      "imageUrl": "https://images.unsplash.com/photo-1732783384071-0cdb7bbbad94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0b3BvZ3JhcGhpYyUyMG1hcHxlbnwwfHx8fDE3NTkxODMzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "topographic map"
+    },
+    {
+      "id": "certificate",
+      "description": "A placeholder for a certificate document.",
+      "imageUrl": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjZXJ0aWZpY2F0ZSUyMGRvY3VtZW50fGVufDB8fHx8MTc1OTE2MjI4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "certificate document"
+    }
+  ]
 }
