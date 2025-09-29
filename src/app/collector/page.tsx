@@ -1,7 +1,7 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
-import { useEffect } from "react";
+import { useActionState, useEffect } from "react";
+import { useFormStatus } from "react-dom";
 import {
   Card,
   CardContent,
@@ -29,7 +29,7 @@ function SubmitButton() {
 export default function CollectorPage() {
   const { toast } = useToast();
   const initialState = { message: "", errors: {} };
-  const [state, dispatch] = useFormState(submitCollection, initialState);
+  const [state, dispatch] = useActionState(submitCollection, initialState);
 
   useEffect(() => {
     if (state.message && !state.errors) {
